@@ -5071,3 +5071,9 @@ body {
 .zento-delivery-box--sand svg {
   color: #b8896b;
 }
+
+/* Built-in photo: zoom in on the face */
+.zento-advisor__avatar img[src*="zento-sophie"] {
+  transform: scale(1.3);
+  transform-origin: 50% 32%;
+}

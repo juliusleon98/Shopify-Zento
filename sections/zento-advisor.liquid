@@ -21,7 +21,7 @@
         {%- if section.settings.image != blank -%}
           {{ section.settings.image | image_url: width: 300 | image_tag: loading: 'lazy', widths: '120, 200, 300', alt: section.settings.name }}
         {%- else -%}
-          <span aria-hidden="true">{{ section.settings.name | slice: 0 | upcase }}</span>
+          <img src="{{ 'zento-sophie.jpg' | asset_url }}" alt="{{ section.settings.name | escape }}" width="240" height="240" loading="lazy">
         {%- endif -%}
       </div>
       <div class="zento-advisor__content">
@@ -54,13 +54,14 @@
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Photo"
+      "label": "Photo",
+      "info": "Leave empty to use the built-in photo of Sophie (assets/zento-sophie.jpg)."
     },
     {
       "type": "text",
       "id": "name",
       "label": "Name",
-      "info": "Used for the photo description and as the initial while there is no photo.",
+      "info": "Used for the photo description.",
       "default": "Sophie"
     },
     {
