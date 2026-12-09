@@ -179,13 +179,13 @@
 }
 
 .menu-drawer__bestsellers-title {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   line-height: 1.3;
   margin-bottom: 0.2rem;
 }
 
 .menu-drawer__bestsellers-price {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   font-weight: 700;
 }
 
@@ -672,7 +672,7 @@
   }
 
   .zento-problem-images__overlay p {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.35;
     min-height: calc(3 * 1.35em);
   }
@@ -697,7 +697,7 @@
   }
 
   .zento-problem-images__overlay p {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -857,7 +857,7 @@
   }
 
   .zento-solution-section__benefit span {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .zento-solution-section__benefit p {
@@ -876,7 +876,7 @@
   }
 
   .zento-solution-section__benefit p {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .zento-solution-section__benefit {
@@ -884,7 +884,7 @@
   }
 
   .zento-solution-section__benefit span {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -961,7 +961,7 @@
   }
 
   .zento-rating-bar__text {
-    font-size: 12px;
+    font-size: 14px;
     white-space: normal;
   }
 }
@@ -1048,7 +1048,7 @@
   padding: 16px 14px 18px;
   text-align: center;
   color: #17202f;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.2;
   font-weight: 850;
   background: rgba(255, 255, 255, 0.88);
@@ -1254,13 +1254,13 @@
   }
 
   .zento-comparison__benefit h3 {
-    font-size: 12px;
+    font-size: 14px;
     margin-bottom: 4px;
     line-height: 1.2;
   }
 
   .zento-comparison__benefit p {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.32;
   }
 
@@ -1278,15 +1278,15 @@
   }
 
   .zento-comparison__product-name {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .zento-comparison__benefit h3 {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .zento-comparison__benefit p {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -1654,7 +1654,7 @@
   display: block;
   margin-bottom: 7px;
   color: #17202f;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
 }
 
@@ -1946,7 +1946,7 @@
   display: block;
   margin: 0 0 4px;
   color: #17202f;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.18;
   font-weight: 800;
 }
@@ -1954,7 +1954,7 @@
 .zento-trust-strip__text span {
   display: block;
   color: #6f6d68;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.35;
   font-weight: 400;
 }
@@ -2031,13 +2031,13 @@
   }
 
   .zento-trust-strip__text strong {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.15;
     margin-bottom: 3px;
   }
 
   .zento-trust-strip__text span {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.28;
   }
 }
@@ -2060,11 +2060,11 @@
   }
 
   .zento-trust-strip__text strong {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .zento-trust-strip__text span {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -2235,21 +2235,21 @@
 }
 
 [id$="__collapsible_content_faq"] .accordion__title {
-  font-size: 1.2rem;
+  font-size: 1.6rem;
 }
 
 [id$="__collapsible_content_faq"] .accordion__content {
-  font-size: 1.2rem;
+  font-size: 1.6rem;
   padding: 0 1.4rem 1.3rem;
 }
 
 @media screen and (min-width: 750px) {
   [id$="__collapsible_content_faq"] .accordion__title {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
   }
 
   [id$="__collapsible_content_faq"] .accordion__content {
-    font-size: 1.2rem;
+    font-size: 1.6rem;
   }
 }
 
@@ -2338,7 +2338,7 @@
 
   .zento-specs__label,
   .zento-specs__value {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -2379,7 +2379,7 @@ cart-drawer .cart__checkout-button {
   align-items: center;
   gap: 0.6rem;
   color: rgba(23, 32, 47, 0.78);
-  font-size: 1.2rem;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.3;
   text-align: center;
@@ -2910,7 +2910,7 @@ section.shopify-pc__banner__dialog {
 }
 
 .shopify-pc__banner__dialog p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.45;
 }
 
@@ -2957,7 +2957,7 @@ section.shopify-pc__banner__dialog {
   padding: 0;
   background: transparent;
   color: #17202f;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
   text-decoration: underline;
 }
@@ -3431,7 +3431,7 @@ section.shopify-pc__banner__dialog {
 .zento-benefits__text {
   margin: 0;
   max-width: 24rem;
-  font-size: 1.4rem;
+  font-size: 14px;
   line-height: 1.5;
   color: rgba(var(--color-foreground), 0.7);
 }
@@ -3467,7 +3467,7 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-benefits__text {
-    font-size: 1.2rem;
+    font-size: 14px;
   }
 }
 
@@ -3821,7 +3821,7 @@ section.shopify-pc__banner__dialog {
 .zento-display-guide__mode small {
   grid-column: 1 / -1;
   color: rgba(var(--color-foreground), 0.7);
-  font-size: 1.4rem;
+  font-size: 14px;
   line-height: 1.4;
 }
 
@@ -3887,7 +3887,7 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-display-guide__mode small {
-    font-size: 1.2rem;
+    font-size: 14px;
   }
 }
 
@@ -3918,14 +3918,14 @@ section.shopify-pc__banner__dialog {
 }
 
 .menu-drawer__bestsellers-title {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   font-weight: 600;
   line-height: 1.3;
 }
 
 .menu-drawer__bestsellers-price {
   color: rgba(var(--color-foreground), 0.7);
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   font-weight: 500;
 }
 
@@ -4294,7 +4294,7 @@ section.shopify-pc__banner__dialog {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   overflow: hidden;
-  font-size: 1.4rem;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -4302,7 +4302,7 @@ section.shopify-pc__banner__dialog {
 .zento-bestsellers__price {
   margin-top: 0.4rem;
   color: #6f6d68;
-  font-size: 1.4rem;
+  font-size: 14px;
   font-weight: 500;
 }
 
@@ -4318,11 +4318,11 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-bestsellers__title {
-    font-size: 1.2rem;
+    font-size: 14px;
   }
 
   .zento-bestsellers__price {
-    font-size: 1.2rem;
+    font-size: 14px;
   }
 }
 
@@ -4783,5 +4783,45 @@ h5,
 
   .zento-reviews-card__body {
     padding: 2rem 2rem 2.2rem;
+  }
+}
+
+/* Page headings from the rich text section (contact, shipping, about): same style as the section titles */
+.rich-text__heading,
+.rich-text__heading.h0,
+.rich-text__heading.h1,
+.rich-text__heading.h2 {
+  color: #17202f;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+@media screen and (max-width: 989px) {
+  .rich-text__heading,
+  .rich-text__heading.h0,
+  .rich-text__heading.h1,
+  .rich-text__heading.h2 {
+    font-size: 28px;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .rich-text__heading,
+  .rich-text__heading.h0,
+  .rich-text__heading.h1,
+  .rich-text__heading.h2 {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .rich-text__heading,
+  .rich-text__heading.h0,
+  .rich-text__heading.h1,
+  .rich-text__heading.h2 {
+    font-size: 24px;
   }
 }
