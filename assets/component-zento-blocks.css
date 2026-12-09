@@ -4391,6 +4391,64 @@ section.shopify-pc__banner__dialog {
 
 /* Header: a touch of sand so the menu bar stands out from the white page */
 .header-wrapper {
-  background: #f3ece3 !important;
+  background: #f8f4ee !important;
   border-bottom: 1px solid rgba(23, 32, 47, 0.08);
+}
+
+/* Stars: rounded, golden stars drawn as a mask (rating bar, reviews summary, review cards) */
+:root {
+  --zento-star-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.6l2.4 5 5.5.7-4 3.8 1 5.4-4.9-2.6-4.9 2.6 1-5.4-4-3.8 5.5-.7z' fill='%23000' stroke='%23000' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --zento-star-gold: #e3ac2e;
+  --zento-star-empty: #e6dfd6;
+}
+
+.zento-rating-bar__stars,
+.zento-reviews__stars--partial,
+.zento-reviews-card__stars {
+  --zs: 20px;
+  position: relative;
+  display: inline-block;
+  width: calc(var(--zs) * 5);
+  height: var(--zs);
+  font-size: 0;
+  line-height: 0;
+  letter-spacing: 0;
+  color: transparent;
+  background: var(--zento-star-empty);
+  -webkit-mask: var(--zento-star-mask) 0 0 / var(--zs) var(--zs) repeat-x;
+  mask: var(--zento-star-mask) 0 0 / var(--zs) var(--zs) repeat-x;
+  transform: none;
+}
+
+.zento-rating-bar__stars-fill,
+.zento-reviews__stars-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  background: var(--zento-star-gold);
+  color: transparent;
+  font-size: 0;
+}
+
+.zento-rating-bar__stars-fill {
+  width: var(--zento-rating-fill, 100%);
+}
+
+.zento-reviews__stars-fill {
+  width: var(--zento-star-fill, 100%);
+}
+
+.zento-reviews-card__stars {
+  display: block;
+  margin: 0;
+}
+
+@media screen and (max-width: 749px) {
+  .zento-rating-bar__stars,
+  .zento-reviews__stars--partial,
+  .zento-reviews-card__stars {
+    --zs: 17px;
+  }
 }

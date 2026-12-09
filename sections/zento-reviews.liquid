@@ -125,8 +125,8 @@
                 {%- endif -%}
                 <div class="zento-reviews-card__body">
                   <div class="zento-reviews-card__rating">
-                    <div class="zento-reviews-card__stars" aria-hidden="true">
-                      {%- for i in (1..5) -%}{% if i <= block.settings.rating %}★{% else %}☆{% endif %}{%- endfor -%}
+                    <div class="zento-reviews-card__stars" style="--zento-star-fill: {{ block.settings.rating | times: 20 }}%;" aria-hidden="true">
+                      <span class="zento-reviews__stars-fill"></span>
                     </div>
                     {%- if card_date != blank -%}
                       <span class="zento-reviews-card__date">{{ card_date | escape }}</span>
