@@ -166,9 +166,9 @@
           "background": "#ffffff",
           "background_gradient": "",
           "text": "#000000",
-          "button": "#6b2d3e",
+          "button": "#b8896b",
           "button_label": "#f5f0eb",
-          "secondary_button_label": "#6b2d3e",
+          "secondary_button_label": "#a57a5c",
           "shadow": "#1c2b35"
         }
       },
@@ -177,9 +177,9 @@
           "background": "#f5f0eb",
           "background_gradient": "",
           "text": "#2d2d2d",
-          "button": "#6b2d3e",
+          "button": "#b8896b",
           "button_label": "#f5f0eb",
-          "secondary_button_label": "#6b2d3e",
+          "secondary_button_label": "#a57a5c",
           "shadow": "#1c2b35"
         }
       },
