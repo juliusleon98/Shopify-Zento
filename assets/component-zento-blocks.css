@@ -4056,10 +4056,10 @@ section.shopify-pc__banner__dialog {
   }
 }
 
-/* Custom sale label (e.g. Early Black Friday): black */
+/* Custom sale label (e.g. Winter Deal): forest green */
 .product__info-container .zento-sale-summary__badge--custom {
-  background-color: #111111;
-  border-color: #111111;
+  background-color: #2e4a3b;
+  border-color: #2e4a3b;
   color: #ffffff;
 }
 

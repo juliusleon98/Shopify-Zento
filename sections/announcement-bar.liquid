@@ -20,33 +20,17 @@
 
 <style>
   .utility-bar--zento-gradient {
-    background: #111111 !important;
+    background: linear-gradient(90deg, #E8E0D3 0%, #DCCFBD 50%, #CDB89E 100%) !important;
   }
   .utility-bar--zento-gradient .announcement-bar__message,
   .utility-bar--zento-gradient .announcement-bar__link {
-    color: #ffffff !important;
+    color: #142621 !important;
   }
   .utility-bar--zento-gradient .slider-button {
     display: none !important;
   }
-  .utility-bar--zento-gradient .announcement-bar__message {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.2rem 1.2rem;
-    margin: 0;
-    padding: 0.2rem 0;
-    font-size: 1.3rem;
-    letter-spacing: 0.08em;
-    line-height: 1.4;
-  }
-  .utility-bar--zento-gradient .announcement-bar__message > span:first-child {
-    font-weight: 700;
-    text-transform: uppercase;
-  }
   .announcement-bar__countdown {
-    color: #c9966f;
+    margin-left: 0.8rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
@@ -323,7 +307,7 @@
           "type": "text",
           "id": "countdown_end",
           "label": "Countdown end (optional)",
-          "info": "Date and time with time zone, e.g. 2026-11-14T23:59:59+01:00. The countdown disappears when it is over."
+          "info": "Date and time with time zone, e.g. 2026-12-31T23:59:59+01:00. The countdown disappears when it is over."
         }
       ]
     }

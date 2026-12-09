@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "In den Warenkorb legen",
       "description": "Beschreibung",
-      "on_sale": "Herbst Sale",
+      "on_sale": "Winter Deal",
       "quantity": {
         "label": "Anzahl",
         "input_label": "Anzahl von {{ product }}",
