@@ -1927,7 +1927,7 @@
   width: 50px;
   height: 50px;
   border-radius: 16px;
-  background: #2e4a3b;
+  background: #6b2d3e;
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -2936,7 +2936,7 @@ section.shopify-pc__banner__dialog {
   padding: 0 12px;
   border: none;
   border-radius: 10px;
-  background: #2e4a3b;
+  background: #6b2d3e;
   color: #ffffff;
   font-size: 14px;
   font-weight: 600;
@@ -3075,16 +3075,16 @@ section.shopify-pc__banner__dialog {
   background: #f5f0eb;
 }
 
-/* Filled forest green with the same slight rounding as the buy button, slightly darker on hover */
+/* Filled wine red with the same slight rounding as the buy button, slightly darker on hover */
 .zento-reviews-card--cta .zento-reviews__button {
   border: none;
   border-radius: 5px;
-  background: #2e4a3b;
+  background: #6b2d3e;
   color: #ffffff;
 }
 
 .zento-reviews-card--cta .zento-reviews__button:hover {
-  background: #243b2f;
+  background: #7d3a4d;
   color: #ffffff;
   opacity: 1;
 }
@@ -3728,20 +3728,20 @@ section.shopify-pc__banner__dialog {
 }
 
 .zento-reviews__button {
-  border: 1.5px solid #2e4a3b;
+  border: 1.5px solid #6b2d3e;
   background: transparent;
-  color: #2e4a3b;
+  color: #6b2d3e;
   font-weight: 700;
 }
 
 .zento-reviews__button:hover {
-  background: #2e4a3b;
+  background: #6b2d3e;
   color: #ffffff;
   opacity: 1;
 }
 
 .zento-reviews-form__button {
-  background: #2e4a3b;
+  background: #6b2d3e;
 }
 
 /* Display guide (sections/zento-display-guide.liquid): display image left, buttons and modes right, plain lists */
@@ -5119,4 +5119,14 @@ body {
 
 .zento-advisor--compact .zento-advisor__button {
   grid-column: 1 / -1;
+}
+
+/* Advice card button: wine red (green is only for buying) */
+.zento-advisor__button.button--primary {
+  --color-button: 107, 45, 62;
+  --color-button-text: 255, 255, 255;
+}
+
+.zento-advisor__button.button--primary:hover {
+  --color-button: 125, 58, 77;
 }
