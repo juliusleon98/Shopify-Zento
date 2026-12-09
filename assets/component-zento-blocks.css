@@ -74,15 +74,15 @@
 
 @media screen and (max-width: 749px) {
   .zento-page__body {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 
   .zento-page__body h2 {
-    font-size: 1.9rem;
+    font-size: 1.8rem;
   }
 
   .zento-page__body h3 {
-    font-size: 1.65rem;
+    font-size: 1.6rem;
   }
 }
 
@@ -129,7 +129,7 @@
 .zento-payment-icons__label {
   margin: 0 0 0.6rem;
   color: rgba(var(--color-foreground), 0.6);
-  font-size: 1.3rem;
+  font-size: 1.2rem;
 }
 
 .zento-payment-icons__list.list-payment {
@@ -259,7 +259,7 @@
   }
 
   .product__info-container .h4 {
-    font-size: 1.45rem;
+    font-size: 1.4rem;
   }
 }
 
@@ -274,7 +274,7 @@
   }
 
   .product__info-container .h4 {
-    font-size: 1.65rem;
+    font-size: 1.6rem;
   }
 }
 
@@ -386,7 +386,7 @@
   border-radius: 999px;
   background: #b8896b;
   color: #fff;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
@@ -482,7 +482,7 @@
   content: '\2713';
   display: block;
   color: #c9966f;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 700;
   line-height: 1;
 }
@@ -586,7 +586,7 @@
 .zento-problem-images__overlay p {
   margin: 0;
   color: #3d4655;
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.4;
   min-height: calc(3 * 1.4em); /* reserve three lines so all cards get the same height */
 }
@@ -628,7 +628,7 @@
   }
 
   .zento-problem-images__eyebrow {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
     margin-bottom: 10px;
   }
@@ -639,7 +639,7 @@
   }
 
   .zento-problem-images__subtitle {
-    font-size: 14.5px;
+    font-size: 14px;
     line-height: 1.55;
   }
 
@@ -672,7 +672,7 @@
   }
 
   .zento-problem-images__overlay p {
-    font-size: 12.8px;
+    font-size: 12px;
     line-height: 1.35;
     min-height: calc(3 * 1.35em);
   }
@@ -693,11 +693,11 @@
   }
 
   .zento-problem-images__overlay h3 {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .zento-problem-images__overlay p {
-    font-size: 12.4px;
+    font-size: 12px;
   }
 }
 
@@ -756,7 +756,7 @@
 .zento-solution-section__text {
   margin: 0 0 26px;
   color: #3d4655;
-  font-size: 16.5px;
+  font-size: 16px;
   line-height: 1.62;
   font-weight: 400;
 }
@@ -780,7 +780,7 @@
 
 .zento-solution-section__benefit span {
   color: #c9966f;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.45;
   font-weight: 800;
   flex-shrink: 0;
@@ -789,7 +789,7 @@
 .zento-solution-section__benefit p {
   margin: 0;
   color: #17202f;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.45;
   font-weight: 400;
 }
@@ -830,7 +830,7 @@
   }
 
   .zento-solution-section__eyebrow {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
     margin-bottom: 10px;
   }
@@ -842,7 +842,7 @@
   }
 
   .zento-solution-section__text {
-    font-size: 14.5px;
+    font-size: 14px;
     line-height: 1.55;
     margin-bottom: 22px;
   }
@@ -857,11 +857,11 @@
   }
 
   .zento-solution-section__benefit span {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .zento-solution-section__benefit p {
-    font-size: 13.8px;
+    font-size: 14px;
     line-height: 1.42;
   }
 }
@@ -876,7 +876,7 @@
   }
 
   .zento-solution-section__benefit p {
-    font-size: 13.4px;
+    font-size: 12px;
   }
 
   .zento-solution-section__benefit {
@@ -919,7 +919,7 @@
   position: relative;
   display: inline-block;
   color: #ddd5cc;
-  font-size: 17px;
+  font-size: 16px;
   letter-spacing: 0.6px;
   line-height: 1;
   white-space: nowrap;
@@ -936,7 +936,7 @@
 }
 
 .zento-rating-bar__text {
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.25;
   color: #4a4a4a;
   font-weight: 400;
@@ -961,7 +961,7 @@
   }
 
   .zento-rating-bar__text {
-    font-size: 13px;
+    font-size: 12px;
     white-space: normal;
   }
 }
@@ -1048,7 +1048,7 @@
   padding: 16px 14px 18px;
   text-align: center;
   color: #17202f;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.2;
   font-weight: 850;
   background: rgba(255, 255, 255, 0.88);
@@ -1073,7 +1073,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1;
   font-weight: 850;
   box-shadow: 0 12px 26px rgba(23, 32, 47, 0.12);
@@ -1124,7 +1124,7 @@
 
 .zento-comparison__benefit p {
   margin: 0;
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.45;
 }
 
@@ -1188,7 +1188,7 @@
   }
 
   .zento-comparison__eyebrow {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
     margin-bottom: 10px;
   }
@@ -1200,7 +1200,7 @@
   }
 
   .zento-comparison__subtitle {
-    font-size: 14.5px;
+    font-size: 14px;
     line-height: 1.55;
   }
 
@@ -1219,7 +1219,7 @@
 
   .zento-comparison__product-name {
     padding: 12px 8px 13px;
-    font-size: 13.5px;
+    font-size: 14px;
   }
 
   .zento-comparison__vs {
@@ -1254,13 +1254,13 @@
   }
 
   .zento-comparison__benefit h3 {
-    font-size: 13px;
+    font-size: 12px;
     margin-bottom: 4px;
     line-height: 1.2;
   }
 
   .zento-comparison__benefit p {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.32;
   }
 
@@ -1278,7 +1278,7 @@
   }
 
   .zento-comparison__product-name {
-    font-size: 12.8px;
+    font-size: 12px;
   }
 
   .zento-comparison__benefit h3 {
@@ -1286,7 +1286,7 @@
   }
 
   .zento-comparison__benefit p {
-    font-size: 10.5px;
+    font-size: 12px;
   }
 }
 
@@ -1416,7 +1416,7 @@
 .zento-reviews-highlight h3 {
   margin: 0 0 9px;
   color: #17202f;
-  font-size: 19px;
+  font-size: 18px;
   line-height: 1.22;
   font-weight: 850;
 }
@@ -1424,7 +1424,7 @@
 .zento-reviews-highlight p {
   margin: 0;
   color: #3d4655;
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -1437,13 +1437,13 @@
 
 .zento-reviews-highlight__author strong {
   color: #17202f;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 850;
 }
 
 .zento-reviews-highlight__author span {
   color: #6f6d68;
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 .zento-reviews-feed {
@@ -1494,7 +1494,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 850;
   flex-shrink: 0;
 }
@@ -1502,7 +1502,7 @@
 .zento-reviews-feed__header strong {
   display: block;
   color: #17202f;
-  font-size: 15.5px;
+  font-size: 16px;
   font-weight: 850;
   margin-bottom: 2px;
 }
@@ -1510,11 +1510,11 @@
 .zento-reviews-feed__header span {
   display: block;
   color: #6f6d68;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .zento-reviews-feed__stars {
-  font-size: 15px;
+  font-size: 14px;
   margin-bottom: 10px;
 }
 
@@ -1529,7 +1529,7 @@
 .zento-reviews-feed p {
   margin: 0;
   color: #17202f;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -1636,7 +1636,7 @@
 .zento-reviews-form__header p {
   margin: 0;
   color: #3d4655;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -1654,7 +1654,7 @@
   display: block;
   margin-bottom: 7px;
   color: #17202f;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 800;
 }
 
@@ -1732,7 +1732,7 @@
   max-width: 36ch;
   margin: 0;
   color: #3d4655;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -1790,7 +1790,7 @@
   }
 
   .zento-reviews__eyebrow {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
   }
 
@@ -1818,11 +1818,11 @@
   }
 
   .zento-reviews-highlight h3 {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .zento-reviews-highlight p {
-    font-size: 13.6px;
+    font-size: 14px;
   }
 
   .zento-reviews-feed {
@@ -1887,7 +1887,7 @@
   border-radius: 999px;
   background: #fff8ef;
   color: #b88b66;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1;
   letter-spacing: 0.14em;
   font-weight: 800;
@@ -1954,7 +1954,7 @@
 .zento-trust-strip__text span {
   display: block;
   color: #6f6d68;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.35;
   font-weight: 400;
 }
@@ -1989,7 +1989,7 @@
 
   .zento-trust-strip__badge {
     margin-bottom: 12px;
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     padding: 7px 12px;
   }
@@ -2031,13 +2031,13 @@
   }
 
   .zento-trust-strip__text strong {
-    font-size: 13.2px;
+    font-size: 12px;
     line-height: 1.15;
     margin-bottom: 3px;
   }
 
   .zento-trust-strip__text span {
-    font-size: 11.3px;
+    font-size: 12px;
     line-height: 1.28;
   }
 }
@@ -2060,11 +2060,11 @@
   }
 
   .zento-trust-strip__text strong {
-    font-size: 12.4px;
+    font-size: 12px;
   }
 
   .zento-trust-strip__text span {
-    font-size: 10.8px;
+    font-size: 12px;
   }
 }
 
@@ -2136,7 +2136,7 @@
 
 @media screen and (min-width: 750px) {
   .product__accordion .accordion__content {
-    font-size: 1.55rem;
+    font-size: 1.6rem;
   }
 }
 
@@ -2154,7 +2154,7 @@
 
 @media screen and (max-width: 749px) {
   [id$="__collapsible_content_faq"] .collapsible-content__header .caption-with-letter-spacing {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
     margin-bottom: 10px;
   }
@@ -2239,17 +2239,17 @@
 }
 
 [id$="__collapsible_content_faq"] .accordion__content {
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   padding: 0 1.4rem 1.3rem;
 }
 
 @media screen and (min-width: 750px) {
   [id$="__collapsible_content_faq"] .accordion__title {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
   }
 
   [id$="__collapsible_content_faq"] .accordion__content {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -2312,14 +2312,14 @@
   flex: 0 0 45%;
   color: #17202f;
   font-weight: 700;
-  font-size: 14.5px;
+  font-size: 14px;
 }
 
 .zento-specs__value {
   flex: 1;
   text-align: right;
   color: #3d4655;
-  font-size: 14.5px;
+  font-size: 14px;
 }
 
 @media screen and (max-width: 749px) {
@@ -2338,7 +2338,7 @@
 
   .zento-specs__label,
   .zento-specs__value {
-    font-size: 13px;
+    font-size: 12px;
   }
 }
 
@@ -2394,7 +2394,7 @@ cart-drawer .cart__checkout-button {
 cart-drawer .totals__total,
 cart-drawer .totals__total-value {
   margin: 0;
-  font-size: 1.9rem;
+  font-size: 1.8rem;
   white-space: nowrap;
 }
 
@@ -2426,7 +2426,7 @@ cart-drawer .totals__total-value {
   .zento-reviews__button {
     width: auto;
     padding: 11px 22px;
-    font-size: 13.5px;
+    font-size: 14px;
   }
 
   .zento-reviews__highlights {
@@ -2447,11 +2447,11 @@ cart-drawer .totals__total-value {
   }
 
   .zento-reviews-highlight h3 {
-    font-size: 15.5px;
+    font-size: 16px;
   }
 
   .zento-reviews-highlight p {
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.5;
   }
 
@@ -2495,7 +2495,7 @@ cart-drawer .totals__total-value {
     grid-column: 2;
     grid-row: 1;
     margin: 4px 0 0;
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .zento-reviews-feed h3,
@@ -2509,7 +2509,7 @@ cart-drawer .totals__total-value {
   }
 
   .zento-reviews-feed p {
-    font-size: 13.5px;
+    font-size: 14px;
     line-height: 1.5;
   }
 
@@ -2536,7 +2536,7 @@ cart-drawer .totals__total-value {
   align-items: center;
   gap: 0.6rem;
   color: rgba(23, 32, 47, 0.78);
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 600;
   line-height: 1.3;
 }
@@ -2561,7 +2561,7 @@ cart-drawer .totals__total-value {
   border-radius: 999px;
   background: #6b2d3e;
   color: #ffffff;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1.2;
@@ -2625,7 +2625,7 @@ cart-drawer .totals__total-value {
 .variant-option--priced .variant-option__name {
   grid-column: 2;
   grid-row: 1;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 700;
 }
 
@@ -2635,7 +2635,7 @@ cart-drawer .totals__total-value {
   flex-direction: column;
   align-items: flex-end;
   gap: 0.3rem;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 700;
   opacity: 1;
 }
@@ -2713,7 +2713,7 @@ cart-drawer .totals__total-value {
 
 [id$="__form"] .field__input {
   background: #ffffff;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
 }
 
 [id$="__form"] .contact__button {
@@ -2906,11 +2906,11 @@ section.shopify-pc__banner__dialog {
 
 .shopify-pc__banner__dialog h2 {
   margin: 0 0 4px;
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .shopify-pc__banner__dialog p {
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.45;
 }
 
@@ -2957,7 +2957,7 @@ section.shopify-pc__banner__dialog {
   padding: 0;
   background: transparent;
   color: #17202f;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 500;
   text-decoration: underline;
 }
@@ -3097,7 +3097,7 @@ section.shopify-pc__banner__dialog {
   max-width: 24ch;
   margin: 0 0 8px;
   color: #3d4655;
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -3166,7 +3166,7 @@ section.shopify-pc__banner__dialog {
 
 .zento-reviews-card__date {
   color: #6f6d68;
-  font-size: 12.5px;
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -3181,7 +3181,7 @@ section.shopify-pc__banner__dialog {
 
 .zento-reviews-card__text {
   color: #3d4655;
-  font-size: 14.5px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -3232,7 +3232,7 @@ section.shopify-pc__banner__dialog {
 .zento-reviews-card__author small {
   display: block;
   color: #6f6d68;
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 .zento-reviews__nav {
@@ -3292,7 +3292,7 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-reviews-card__text {
-    font-size: 13.6px;
+    font-size: 14px;
     line-height: 1.5;
   }
 
@@ -3326,11 +3326,11 @@ section.shopify-pc__banner__dialog {
 
 .zento-sale-summary .badge {
   padding: 0.35rem 1rem;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
 }
 
 .zento-sale-summary__text {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   opacity: 0.7;
 }
 
@@ -3359,7 +3359,7 @@ section.shopify-pc__banner__dialog {
 
 .variant-option__was {
   color: #9a9a9a;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   font-weight: 400;
   text-decoration: line-through;
 }
@@ -3423,7 +3423,7 @@ section.shopify-pc__banner__dialog {
 
 .zento-benefits__heading {
   margin: 0 0 0.4rem;
-  font-size: 1.7rem;
+  font-size: 1.6rem;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -3463,11 +3463,11 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-benefits__heading {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 
   .zento-benefits__text {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -3712,7 +3712,7 @@ section.shopify-pc__banner__dialog {
   .zento-info__eyebrow,
   .zento-bestsellers__eyebrow,
   [id$="__collapsible_content_faq"] .collapsible-content__header .caption-with-letter-spacing {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.14em;
   }
 }
@@ -3798,7 +3798,7 @@ section.shopify-pc__banner__dialog {
   display: flex;
   align-items: center;
   gap: 1.1rem;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 600;
 }
 
@@ -3814,14 +3814,14 @@ section.shopify-pc__banner__dialog {
 }
 
 .zento-display-guide__mode strong {
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 600;
 }
 
 .zento-display-guide__mode small {
   grid-column: 1 / -1;
   color: rgba(var(--color-foreground), 0.7);
-  font-size: 1.35rem;
+  font-size: 1.4rem;
   line-height: 1.4;
 }
 
@@ -3861,7 +3861,7 @@ section.shopify-pc__banner__dialog {
 
   .zento-display-guide__group {
     padding-bottom: 0.8rem;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
   }
 
   .zento-display-guide__keys + .zento-display-guide__group {
@@ -3875,7 +3875,7 @@ section.shopify-pc__banner__dialog {
 
   .zento-display-guide__key {
     gap: 1rem;
-    font-size: 1.35rem;
+    font-size: 1.4rem;
   }
 
   .zento-display-guide__mode {
@@ -3887,7 +3887,7 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-display-guide__mode small {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -3918,14 +3918,14 @@ section.shopify-pc__banner__dialog {
 }
 
 .menu-drawer__bestsellers-title {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   font-weight: 600;
   line-height: 1.3;
 }
 
 .menu-drawer__bestsellers-price {
   color: rgba(var(--color-foreground), 0.7);
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 500;
 }
 
@@ -3952,7 +3952,7 @@ section.shopify-pc__banner__dialog {
   padding-top: 0.8rem;
   padding-bottom: 0.8rem;
   color: rgba(var(--color-foreground), 0.7);
-  font-size: 1.5rem;
+  font-size: 1.4rem;
 }
 
 /* Mobile menu: no empty grey footer bar when it holds neither language/country selectors nor social links */
@@ -4143,7 +4143,7 @@ section.shopify-pc__banner__dialog {
   min-height: 44px;
   margin: 0 0 2px;
   color: #17202f;
-  font-size: 1.7rem;
+  font-size: 1.6rem;
   line-height: 1.3;
   font-weight: 800;
 }
@@ -4200,7 +4200,7 @@ section.shopify-pc__banner__dialog {
   margin: 0 auto;
   text-align: center;
   color: #3d4655;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   line-height: 1.6;
   text-wrap: balance;
 }
@@ -4294,7 +4294,7 @@ section.shopify-pc__banner__dialog {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   overflow: hidden;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -4318,11 +4318,11 @@ section.shopify-pc__banner__dialog {
   }
 
   .zento-bestsellers__title {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
   }
 
   .zento-bestsellers__price {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -4445,5 +4445,186 @@ section.shopify-pc__banner__dialog {
   .zento-reviews__stars--partial,
   .zento-reviews-card__stars {
     --zs: 17px;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Type scale for the whole store
+   Body-level sizes: 12 (eyebrows, pills, fine print) / 14 (nav, captions, card text) /
+   16 (body, bullets, buttons) / 18 (card titles) / 24 (prices).
+   Titles: 30 desktop, 28 tablet, 26 phone (small phones 24), same for the product title.
+   ------------------------------------------------------------------ */
+body {
+  letter-spacing: 0.01em;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.h0,
+.h1,
+.h2,
+.h3 {
+  letter-spacing: -0.01em;
+}
+
+h4,
+h5,
+.h4,
+.h5 {
+  letter-spacing: 0;
+}
+
+.button,
+.product-form__submit {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.price-item {
+  letter-spacing: 0;
+}
+
+/* Announcement bar: small and quiet, smaller than the menu */
+.utility-bar .announcement-bar__message {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.header__menu-item {
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+/* Footer */
+.footer-block__heading {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.footer .list-menu__item--link {
+  font-size: 1.4rem;
+  letter-spacing: 0.01em;
+}
+
+.footer .copyright__content {
+  font-size: 1.2rem;
+  letter-spacing: 0.01em;
+}
+
+/* Product page */
+.product__title h1,
+.product__title .h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.product__info-container .icon-with-text--vertical .h4 {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+.accordion__title {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.accordion__content,
+.accordion__content p,
+.accordion__content li {
+  font-size: 1.6rem;
+  letter-spacing: 0.01em;
+}
+
+.product__info-container .variant-option__name {
+  font-size: 1.6rem;
+  letter-spacing: 0.01em;
+}
+
+.product__info-container .variant-option__price,
+.product__info-container .variant-option__amounts {
+  font-size: 1.6rem;
+  letter-spacing: 0;
+}
+
+.product__info-container .variant-option__was {
+  font-size: 1.4rem;
+}
+
+.zento-price-notes li {
+  font-size: 1.4rem;
+}
+
+/* Section titles: one size per breakpoint (the FAQ title needs !important to beat its older rule) */
+.zento-reviews__title,
+.zento-problem-images__title,
+.zento-solution-section__title,
+.zento-comparison__title,
+.zento-specs__title,
+.zento-benefits__title,
+.zento-display-guide__title,
+[id$="__collapsible_content_faq"] .collapsible-content__heading {
+  font-size: 30px !important;
+}
+
+@media screen and (max-width: 989px) {
+  .product__title h1,
+  .product__title .h1 {
+    font-size: 2.8rem;
+  }
+
+  .zento-reviews__title,
+  .zento-problem-images__title,
+  .zento-solution-section__title,
+  .zento-comparison__title,
+  .zento-specs__title,
+  .zento-benefits__title,
+  .zento-display-guide__title,
+  [id$="__collapsible_content_faq"] .collapsible-content__heading {
+    font-size: 28px !important;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .product__title h1,
+  .product__title .h1 {
+    font-size: 2.6rem;
+  }
+
+  .zento-reviews__title,
+  .zento-problem-images__title,
+  .zento-solution-section__title,
+  .zento-comparison__title,
+  .zento-specs__title,
+  .zento-benefits__title,
+  .zento-display-guide__title,
+  [id$="__collapsible_content_faq"] .collapsible-content__heading {
+    font-size: 26px !important;
+  }
+
+  .menu-drawer__menu-item {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .zento-reviews__title,
+  .zento-problem-images__title,
+  .zento-solution-section__title,
+  .zento-comparison__title,
+  .zento-specs__title,
+  .zento-benefits__title,
+  .zento-display-guide__title,
+  [id$="__collapsible_content_faq"] .collapsible-content__heading {
+    font-size: 24px !important;
   }
 }
