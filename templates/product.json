@@ -40,7 +40,7 @@
           "type": "price",
           "settings": {
             "show_shipping_note": false,
-            "warranty_note": "2 Jahre Garantie",
+            "warranty_note": "",
             "sale_label": "Winter Deal"
           }
         },
@@ -69,7 +69,10 @@
           "settings": {
             "payment_icons_label": "Sicher bezahlen mit",
             "show_delivery_box": true,
-            "delivery_text": "nach Deutschland, Lieferung in 7–10 Werktagen"
+            "delivery_text": "nach Deutschland, Lieferung in 7–10 Werktagen",
+            "show_warranty_box": true,
+            "warranty_title": "2 Jahre Garantie",
+            "warranty_text": "Bei Mängeln kümmern wir uns darum."
           }
         },
         "collapsible_tab_description": {

@@ -290,7 +290,16 @@
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
                       <p>
                         <strong>{% if product.price_min >= 5000 %}Versandkostenfrei{% else %}Versandkostenfrei ab 50&nbsp;€{% endif %}</strong>
-                        {{ block.settings.delivery_text | escape }}
+                        {{ block.settings.delivery_text | escape | replace: '–', '&#8288;–&#8288;' }}
+                      </p>
+                    </div>
+                  {%- endif -%}
+                  {%- if block.settings.show_warranty_box -%}
+                    <div class="zento-delivery-box">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.5 7 10 4-1.5 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4.5"/></svg>
+                      <p>
+                        <strong>{{ block.settings.warranty_title | escape }}</strong>
+                        {{ block.settings.warranty_text | escape }}
                       </p>
                     </div>
                   {%- endif -%}
@@ -1198,6 +1207,24 @@
           "id": "show_delivery_box",
           "label": "Show the free shipping and delivery time box",
           "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_warranty_box",
+          "label": "Show the warranty box",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "warranty_title",
+          "label": "Warranty box title",
+          "default": "2 Jahre Garantie"
+        },
+        {
+          "type": "text",
+          "id": "warranty_text",
+          "label": "Warranty box text",
+          "default": "Bei Mängeln kümmern wir uns darum."
         },
         {
           "type": "text",
