@@ -4884,3 +4884,30 @@ main .h3 {
     font-size: 24px;
   }
 }
+
+/* Nunito is rounder than Inter: no negative tracking on headings */
+h1,
+h2,
+h3,
+.h0,
+.h1,
+.h2,
+.h3,
+.zento-reviews__title,
+.zento-problem-images__title,
+.zento-solution-section__title,
+.zento-comparison__title,
+.zento-specs__title,
+.zento-benefits__title,
+.zento-display-guide__title,
+[id$="__collapsible_content_faq"] .collapsible-content__heading,
+.rich-text__heading,
+.product__title h1,
+.product__title .h1,
+main .title {
+  letter-spacing: 0;
+}
+
+body {
+  letter-spacing: 0.005em;
+}
