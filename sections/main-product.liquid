@@ -270,7 +270,10 @@
               {%- when 'payment_icons' -%}
                 <div class="zento-payment-icons" {{ block.shopify_attributes }}>
                   {%- if block.settings.payment_icons_label != blank -%}
-                    <p class="zento-payment-icons__label">{{ block.settings.payment_icons_label | escape }}</p>
+                    <p class="zento-payment-icons__label">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+                      {{ block.settings.payment_icons_label | escape }}
+                    </p>
                   {%- endif -%}
                   <ul class="list list-payment zento-payment-icons__list" role="list">
                     {%- assign shown_payment_types = 'klarna,american_express,shopify_pay,apple_pay,google_pay,master,visa' | split: ',' -%}
@@ -282,6 +285,15 @@
                       {%- endif -%}
                     {%- endfor -%}
                   </ul>
+                  {%- if block.settings.show_delivery_box -%}
+                    <div class="zento-delivery-box">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+                      <p>
+                        <strong>{% if product.price_min >= 5000 %}Versandkostenfrei{% else %}Versandkostenfrei ab 50&nbsp;€{% endif %}</strong>
+                        {{ block.settings.delivery_text | escape }}
+                      </p>
+                    </div>
+                  {%- endif -%}
                 </div>
               {%- when 'collapsible_tab' -%}
                 <div class="product__accordion accordion quick-add-hidden" {{ block.shopify_attributes }}>
@@ -1179,7 +1191,19 @@
           "type": "text",
           "id": "payment_icons_label",
           "label": "Label",
-          "default": "Sichere & geschützte Zahlung"
+          "default": "Sicher bezahlen mit"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_delivery_box",
+          "label": "Show the free shipping and delivery time box",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "delivery_text",
+          "label": "Text after \"Versandkostenfrei\"",
+          "default": "nach Deutschland, Lieferung in 7–10 Werktagen"
         }
       ]
     },

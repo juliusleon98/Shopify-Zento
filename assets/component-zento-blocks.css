@@ -4913,3 +4913,147 @@ body {
 }
 
 /* sync marker 2026-12-09 */
+
+/* Payment label with a lock icon, and the free shipping / delivery time box */
+.zento-payment-icons__label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+  color: #17202f;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.zento-payment-icons__label svg {
+  width: 1.8rem;
+  height: 1.8rem;
+  flex: none;
+}
+
+.zento-delivery-box {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-top: 2rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 1.2rem;
+  background: #eef3ef;
+  color: #2e4a3b;
+  text-align: left;
+}
+
+.zento-delivery-box svg {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+}
+
+.zento-delivery-box p {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.zento-delivery-box strong {
+  font-weight: 800;
+}
+
+/* Personal advice card (sections/zento-advisor.liquid) */
+.zento-advisor__card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.6rem 2.4rem;
+  align-items: center;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 3.2rem;
+  border-radius: 2rem;
+  background: #f5f0eb;
+}
+
+.zento-advisor__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-row: 1;
+  width: 11rem;
+  height: 11rem;
+  overflow: hidden;
+  border: 0.4rem solid #ffffff;
+  border-radius: 50%;
+  background: #e9dfd6;
+  color: #6b2d3e;
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.zento-advisor__avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.zento-advisor__eyebrow {
+  margin: 0 0 0.8rem;
+  color: #c9966f;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.zento-advisor__title {
+  margin: 0 0 1rem;
+  color: #17202f;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.zento-advisor__text {
+  margin: 0;
+  color: rgba(var(--color-foreground), 0.75);
+  font-size: 1.6rem;
+  line-height: 1.6;
+}
+
+.zento-advisor__button {
+  grid-column: 1 / -1;
+  gap: 1rem;
+  width: 100%;
+}
+
+.zento-advisor__button svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+@media screen and (max-width: 749px) {
+  .zento-advisor__card {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1.6rem;
+    padding: 2.4rem 2rem;
+    border-radius: 1.6rem;
+    text-align: center;
+  }
+
+  .zento-advisor__avatar {
+    width: 8rem;
+    height: 8rem;
+    border-width: 0.3rem;
+    font-size: 3rem;
+  }
+
+  .zento-advisor__title {
+    font-size: 2rem;
+  }
+
+  .zento-advisor__text {
+    font-size: 1.4rem;
+  }
+}
