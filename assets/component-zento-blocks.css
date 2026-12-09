@@ -4628,3 +4628,160 @@ h5,
     font-size: 24px !important;
   }
 }
+
+/* ------------------------------------------------------------------
+   Spacing system: 8 / 12 / 16 / 24 / 32 / 48 / 64
+   Section padding comes from the section settings (64 desktop, 48 phone).
+   Eyebrow to title 12, title to content 32 (28 on phones), cards breathe.
+   ------------------------------------------------------------------ */
+
+/* Announcement bar: optically centered (uppercase letters sit a little high, tracking adds space on the right) */
+.utility-bar .announcement-bar__message {
+  padding: 1.15rem 0 0.85rem 0.1em;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Sale label: one pill with the saving inside */
+.zento-sale-summary {
+  margin-bottom: 0.4rem;
+}
+
+.zento-sale-summary .badge {
+  padding: 0.6rem 1.4rem;
+  font-size: 1.2rem !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+/* Section headings: eyebrow, title, content */
+.zento-reviews__eyebrow,
+.zento-problem-images__eyebrow,
+.zento-solution-section__eyebrow,
+.zento-comparison__eyebrow,
+.zento-specs__eyebrow,
+.zento-benefits__eyebrow,
+.zento-display-guide__eyebrow,
+[id$="__collapsible_content_faq"] .collapsible-content__header .caption-with-letter-spacing {
+  margin-bottom: 1.2rem;
+}
+
+.zento-reviews__title,
+.zento-problem-images__title,
+.zento-solution-section__title,
+.zento-comparison__title,
+.zento-specs__title,
+.zento-benefits__title,
+.zento-display-guide__title,
+[id$="__collapsible_content_faq"] .collapsible-content__heading {
+  margin-bottom: 3.2rem !important;
+  line-height: 1.2;
+}
+
+/* Cards and rows get more room */
+.zento-benefits__item {
+  padding: 2.8rem 2rem 2.6rem;
+}
+
+.zento-benefits__grid {
+  gap: 2rem;
+}
+
+.zento-comparison__benefit {
+  padding: 1.8rem 2.4rem;
+}
+
+.zento-comparison__rows {
+  gap: 1.4rem;
+}
+
+.zento-comparison__pair {
+  gap: 1.4rem;
+}
+
+[id$="__collapsible_content_faq"] .accordion summary {
+  padding: 1.8rem 2rem;
+}
+
+[id$="__collapsible_content_faq"] .accordion {
+  margin-top: 1.2rem;
+}
+
+.zento-display-guide__key,
+.zento-display-guide__mode {
+  padding: 1.4rem 0;
+}
+
+.zento-solution-section__benefits {
+  gap: 1.8rem;
+}
+
+.zento-solution-section__text {
+  margin-bottom: 2.8rem;
+  line-height: 1.6;
+}
+
+.zento-reviews-card__body {
+  padding: 2.2rem 2.4rem 2.4rem;
+}
+
+.zento-reviews-card__author {
+  padding-top: 1.8rem;
+}
+
+@media screen and (max-width: 749px) {
+  .zento-reviews__title,
+  .zento-problem-images__title,
+  .zento-solution-section__title,
+  .zento-comparison__title,
+  .zento-specs__title,
+  .zento-benefits__title,
+  .zento-display-guide__title,
+  [id$="__collapsible_content_faq"] .collapsible-content__heading {
+    margin-bottom: 2.8rem !important;
+  }
+
+  .zento-benefits__item {
+    padding: 2.2rem 1.4rem 2rem;
+  }
+
+  .zento-benefits__grid {
+    gap: 1.4rem;
+  }
+
+  .zento-comparison__benefit {
+    min-height: 6.4rem;
+    padding: 1.5rem 1.6rem;
+  }
+
+  .zento-comparison__rows,
+  .zento-comparison__pair {
+    gap: 1.2rem;
+  }
+
+  .zento-comparison__products {
+    margin-bottom: 3.2rem;
+  }
+
+  [id$="__collapsible_content_faq"] .accordion summary {
+    padding: 1.7rem 1.8rem;
+  }
+
+  .zento-display-guide__key,
+  .zento-display-guide__mode {
+    padding: 1.2rem 0;
+  }
+
+  .zento-display-guide__keys + .zento-display-guide__group {
+    margin-top: 2.8rem;
+  }
+
+  .zento-solution-section__benefits {
+    gap: 1.6rem;
+  }
+
+  .zento-reviews-card__body {
+    padding: 2rem 2rem 2.2rem;
+  }
+}

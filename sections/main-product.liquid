@@ -136,8 +136,10 @@
                 {%- endcomment -%}
                 {%- if max_saving > 0 -%}
                   <div class="zento-sale-summary" {{ block.shopify_attributes }}>
-                    <span class="badge price__badge-sale color-{{ settings.sale_badge_color_scheme }}{% if block.settings.sale_label != blank %} zento-sale-summary__badge--custom{% endif %}">{% if block.settings.sale_label != blank %}{{ block.settings.sale_label | escape }}{% else %}{{ 'products.product.on_sale' | t }}{% endif %}</span>
-                    <span class="zento-sale-summary__text">{% if product.price_varies %}Bis zu {{ max_saving }} % sparen{% else %}{{ max_saving }} % sparen{% endif %}</span>
+                    <span class="badge price__badge-sale color-{{ settings.sale_badge_color_scheme }}{% if block.settings.sale_label != blank %} zento-sale-summary__badge--custom{% endif %}">
+                      {%- if block.settings.sale_label != blank -%}{{ block.settings.sale_label | escape }}{%- else -%}{{ 'products.product.on_sale' | t }}{%- endif -%}
+                      {%- if product.price_varies %}&nbsp;&middot;&nbsp;bis zu -{{ max_saving }}&nbsp;%{% else %}&nbsp;&middot;&nbsp;-{{ max_saving }}&nbsp;%{% endif -%}
+                    </span>
                   </div>
                 {%- endif -%}
                 {%- if single_on_sale -%}
