@@ -5061,3 +5061,13 @@ body {
 .zento-delivery-box + .zento-delivery-box {
   margin-top: 1rem;
 }
+
+/* Warranty box in the sand tone */
+.zento-delivery-box--sand {
+  background: #f5f0eb;
+  color: #17202f;
+}
+
+.zento-delivery-box--sand svg {
+  color: #b8896b;
+}
