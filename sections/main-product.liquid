@@ -304,6 +304,35 @@
                     </div>
                   {%- endif -%}
                 </div>
+              {%- when 'advisor' -%}
+                <div class="zento-advisor zento-advisor--compact" {{ block.shopify_attributes }}>
+                  <div class="zento-advisor__card">
+                    <div class="zento-advisor__avatar">
+                      {%- if block.settings.image != blank -%}
+                        {{ block.settings.image | image_url: width: 300 | image_tag: loading: 'lazy', widths: '120, 200, 300', alt: block.settings.name }}
+                      {%- else -%}
+                        <img src="{{ 'zento-sophie.jpg' | asset_url }}" alt="{{ block.settings.name | escape }}" width="240" height="240" loading="lazy">
+                      {%- endif -%}
+                    </div>
+                    <div class="zento-advisor__content">
+                      {%- if block.settings.eyebrow != blank -%}
+                        <p class="zento-advisor__eyebrow">{{ block.settings.eyebrow | escape }}</p>
+                      {%- endif -%}
+                      {%- if block.settings.heading != blank -%}
+                        <h3 class="zento-advisor__title">{{ block.settings.heading | escape }}</h3>
+                      {%- endif -%}
+                      {%- if block.settings.text != blank -%}
+                        <p class="zento-advisor__text">{{ block.settings.text | escape }}</p>
+                      {%- endif -%}
+                    </div>
+                    {%- if block.settings.button_label != blank -%}
+                      <a href="{{ block.settings.button_link | default: routes.root_url }}" class="zento-advisor__button button button--primary button--full-width">
+                        {{ block.settings.button_label | escape }}
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                      </a>
+                    {%- endif -%}
+                  </div>
+                </div>
               {%- when 'collapsible_tab' -%}
                 <div class="product__accordion accordion quick-add-hidden" {{ block.shopify_attributes }}>
                   <details id="Details-{{ block.id }}-{{ section.id }}">
@@ -1232,6 +1261,20 @@
           "label": "Text after \"Versandkostenfrei\"",
           "default": "nach Deutschland, Lieferung in 7–10 Werktagen"
         }
+      ]
+    },
+    {
+      "type": "advisor",
+      "name": "Advisor card",
+      "limit": 1,
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Photo", "info": "Leave empty to use the built-in photo of Sophie (assets/zento-sophie.jpg)." },
+        { "type": "text", "id": "name", "label": "Name", "default": "Sophie" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow text", "default": "Persönliche Beratung" },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Du hast Fragen? Sophie hilft dir gern." },
+        { "type": "textarea", "id": "text", "label": "Text", "default": "Sophie und das Zento-Team helfen dir bei Fragen zum Produkt, zur Bestellung oder zur Lieferung, ehrlich und ohne Verkaufsdruck." },
+        { "type": "text", "id": "button_label", "label": "Button label", "default": "Nachricht schreiben" },
+        { "type": "url", "id": "button_link", "label": "Button link" }
       ]
     },
     {

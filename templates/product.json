@@ -119,6 +119,17 @@
             "content": "<p>Zento One kommt mit 2 Jahren Garantie. Hast du in dieser Zeit ein Problem, melde dich bei unserem Support, wir kümmern uns um Ersatz oder Reparatur.</p>",
             "page": ""
           }
+        },
+        "advisor": {
+          "type": "advisor",
+          "settings": {
+            "name": "Sophie",
+            "eyebrow": "Persönliche Beratung",
+            "heading": "Du hast Fragen? Sophie hilft dir gern.",
+            "text": "Sophie und das Zento-Team helfen dir bei Fragen zum Produkt, zur Bestellung oder zur Lieferung, ehrlich und ohne Verkaufsdruck.",
+            "button_label": "Nachricht schreiben",
+            "button_link": "/pages/contact"
+          }
         }
       },
       "block_order": [
@@ -134,7 +145,8 @@
         "collapsible_tab_faq_6",
         "collapsible_tab_faq_comfort",
         "collapsible_tab_faq_7",
-        "collapsible_tab_faq_8"
+        "collapsible_tab_faq_8",
+        "advisor"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -1041,18 +1053,54 @@
         "padding_bottom": 64
       }
     },
-    "zento_advisor": {
-      "type": "zento-advisor",
+    "image_banner_contact": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Noch Fragen?",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Schreib uns, wir antworten in der Regel innerhalb von 24 Stunden (werktags).",
+            "text_style": "body"
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Kontakt aufnehmen",
+            "button_link_1": "/pages/contact",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "buttons"
+      ],
+      "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "name": "Sophie",
-        "eyebrow": "Persönliche Beratung",
-        "heading": "Du hast Fragen? Sophie hilft dir gern.",
-        "text": "Sophie und das Zento-Team helfen dir bei Fragen zum Produkt, zur Bestellung oder zur Lieferung, ehrlich und ohne Verkaufsdruck.",
-        "button_label": "Nachricht schreiben",
-        "button_link": "/pages/contact",
-        "color_scheme": "scheme-1",
-        "padding_top": 64,
-        "padding_bottom": 64
+        "image": "shopify://shop_images/Zento_Produkte_Schwebend.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false,
+        "show_text_box_mobile": true
       }
     }
   },
@@ -1066,6 +1114,6 @@
     "zento_solution",
     "zento_comparison",
     "collapsible_content_faq",
-    "zento_advisor"
+    "image_banner_contact"
   ]
 }

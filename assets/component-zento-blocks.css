@@ -5077,3 +5077,46 @@ body {
   transform: scale(1.3);
   transform-origin: 50% 32%;
 }
+
+/* Advice card inside the product info column: photo left, text right, button below */
+.zento-advisor--compact {
+  margin-top: 2.4rem;
+}
+
+.zento-advisor--compact .zento-advisor__card {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  justify-items: stretch;
+  gap: 1.4rem 1.6rem;
+  max-width: none;
+  margin: 0;
+  padding: 2rem;
+  border-radius: 1.6rem;
+  text-align: left;
+}
+
+.zento-advisor--compact .zento-advisor__avatar {
+  width: 7.2rem;
+  height: 7.2rem;
+  border-width: 0.3rem;
+}
+
+.zento-advisor--compact .zento-advisor__eyebrow {
+  margin-bottom: 0.4rem;
+  font-size: 1.2rem;
+}
+
+.zento-advisor--compact .zento-advisor__title {
+  margin-bottom: 0.6rem;
+  font-size: 1.8rem;
+  line-height: 1.3;
+}
+
+.zento-advisor--compact .zento-advisor__text {
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.zento-advisor--compact .zento-advisor__button {
+  grid-column: 1 / -1;
+}
